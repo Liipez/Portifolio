@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Luiz Felipe | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Luiz Felipe</h1>
+    <p id="subtitle">Desenvolvedor em formação | Full Stack</p>
+    <button class="lang-btn">🇺🇸 English</button>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2 id="aboutTitle">Sobre mim</h2>
+    <p id="aboutText">
+      💻 Estudante de Engenharia de Software e desenvolvedor em formação, em busca da primeira oportunidade na área de tecnologia.<br>
+      Atualmente estudo Java com Programação Orientada a Objetos (POO) e o ecossistema Spring, com foco em Spring Boot para desenvolvimento de aplicações backend robustas.<br><br>
+
+      🚀 Tenho experiência prática no desenvolvimento backend com Java e Spring Boot, utilizando bancos de dados como MySQL e H2 para testes.<br>
+      Também possuo conhecimentos em Python, C#, HTML, CSS e JavaScript, ampliando minha visão como desenvolvedor full stack em evolução.<br><br>
+
+      🔎 Estou constantemente aprimorando meus conhecimentos em lógica de programação, algoritmos, Git, GitHub e boas práticas de desenvolvimento.<br><br>
+
+      🎯 Meu objetivo é conquistar minha primeira oportunidade como desenvolvedor e evoluir continuamente na área de software.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education">
+    <h2 id="educationTitle">🎓 Formação Acadêmica</h2>
+
+    <div class="edu-item">
+      <h3 id="edu1Title">Técnico em Desenvolvimento de Sistemas</h3>
+      <p id="edu1Place">Senac – Centro de Educação Profissional Joaquim Loiola</p>
+      <span id="edu1Status">📚 Cursando</span>
+    </div>
+    <br>
+    <div class="edu-item">
+      <h3 id="edu2Title">Engenharia de Software</h3>
+      <p id="edu2Place">Uniceplac – Centro Universitário do Planalto Central Apparecido dos Santos</p>
+      <span id="edu2Status">📚 Cursando</span>
+    </div>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section class="languages">
+    <h2 id="languagesTitle">🌍 Idiomas</h2>
+
+    <div class="lang-item">
+      <span>🇧🇷</span>
+      <div>
+        <strong id="langPt">Português</strong>
+        <p id="langPtLevel">Nativo</p>
+      </div>
+    </div>
+
+    <div class="lang-item">
+      <span>🇺🇸</span>
+      <div>
+        <strong id="langEn">Inglês</strong>
+        <p id="langEnLevel">Básico / Intermediário</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+    <h2 id="projectsTitle">Projetos</h2>
+
+    <div class="card">
+      <h3 id="projectTitle">Sistema de Padaria</h3>
+      <h4 id="projectStatus">(Em Desenvolvimento)</h4>
+      <img src="Padaria.png" alt="Bakery System">
+      <p id="projectDescription">
+        Este projeto é um sistema de gestão para padaria, desenvolvido em Java com Spring Boot.
+        Ele permite o cadastro, listagem e gerenciamento de produtos, usuários e pedidos,
+        utilizando PostgreSQL como banco de dados.
+      </p>
+      <br>
+      <a id="projectLink" href="#" target="_blank">🔗 Ver projeto no GitHub</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2 id="contactTitle">Contato</h2>
+    <a href="https://www.linkedin.com/in/luizfelipe" target="_blank">
+      <img src="linkedin.png" alt="LinkedIn">
+    </a>
+    <a href="https://github.com/luizfelipe" target="_blank">
+      <img src="github.png" alt="GitHub">
+    </a>
+  </section>
+
+  <!-- SCRIPT -->
+  <script>
+    const langBtn = document.querySelector(".lang-btn");
+    let isEnglish = false;
+
+    langBtn.addEventListener("click", () => {
+      isEnglish = !isEnglish;
+
+      if (isEnglish) {
+        langBtn.textContent = "🇧🇷 Português";
+
+        subtitle.textContent = "Software Engineering Student | Full Stack Developer";
+        aboutTitle.textContent = "About Me";
+        aboutText.innerHTML = `
+          💻 Software Engineering student and aspiring Full Stack Developer seeking my first opportunity in tech.<br>
+          Focused on backend development using Java, OOP, and Spring Boot.<br><br>
+
+          🚀 Experience developing backend systems with Java and Spring Boot using MySQL and H2.<br>
+          Knowledge of Python, C#, HTML, CSS, and JavaScript.<br><br>
+
+          🔎 Constantly improving skills in clean code, algorithms, Git, and GitHub.<br><br>
+
+          🎯 Goal: secure my first developer role and grow professionally.
+        `;
+
+        educationTitle.textContent = "🎓 Academic Background";
+        edu1Title.textContent = "Systems Development Technician";
+        edu1Place.textContent = "Senac – Joaquim Loiola Professional Education Center";
+        edu1Status.textContent = "📚 Currently Studying";
+
+        edu2Title.textContent = "Software Engineering";
+        edu2Place.textContent = "Uniceplac – Central Plateau University Center";
+        edu2Status.textContent = "📚 Currently Studying";
+
+        languagesTitle.textContent = "🌍 Languages";
+        langPt.textContent = "Portuguese";
+        langPtLevel.textContent = "Native";
+        langEn.textContent = "English";
+        langEnLevel.textContent = "Basic / Intermediate";
+
+        projectsTitle.textContent = "Projects";
+        projectTitle.textContent = "Bakery Management System";
+        projectStatus.textContent = "(In Development)";
+        projectDescription.innerHTML = `
+          Bakery management system developed in Java with Spring Boot.
+          Handles products, users, and orders using PostgreSQL.
+        `;
+        projectLink.textContent = "🔗 View project on GitHub";
+
+        contactTitle.textContent = "Contact";
+
+      } else {
+        location.reload();
+      }
+    });
+  </script>
+
+</body>
+</html>
+
