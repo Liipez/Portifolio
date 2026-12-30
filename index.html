@@ -9,44 +9,66 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Luiz Felipe | Desenvolvedor Full Stack em formação">
   <meta property="og:description" content="Estudante de Engenharia de Software com foco em Java e Spring Boot. Veja meus projetos.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230d1117'/%3E%3Ctext x='50' y='66' font-size='48' text-anchor='middle' fill='%2358a6ff' font-family='monospace' font-weight='bold'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230d1117'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='%2358a6ff' font-family='monospace' font-weight='bold'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
   <nav class="topo" aria-label="Principal">
-    <a class="marca" href="#inicio">Luiz Felipe</a>
-    <ul>
+    <a class="marca" href="#inicio"><span class="simbolo" aria-hidden="true">&lt;/&gt;</span> Luiz Felipe</a>
+    <ul id="menu">
       <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
       <li><a href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
       <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
       <li><a href="#formacao" data-i18n="nav.education">Formação</a></li>
       <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
     </ul>
-    <button type="button" class="lang-btn" id="lang-btn" aria-label="Switch language to English">🇺🇸 English</button>
+    <button type="button" class="lang-btn" id="lang-btn" aria-label="Switch language to English"><b>EN</b> English</button>
   </nav>
 
   <header class="hero" id="inicio">
-    <p class="ola" data-i18n="hero.hello">Olá, eu sou</p>
-    <h1>Luiz Felipe</h1>
-    <p class="subtitulo" data-i18n="hero.subtitle">Desenvolvedor em formação | Full Stack</p>
-    <p class="resumo" data-i18n="hero.summary">Estudante de Engenharia de Software com foco em Java e Spring Boot, em busca da primeira oportunidade na área de tecnologia.</p>
-    <div class="acoes">
-      <a class="btn primario" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
-      <a class="btn" href="https://github.com/Liipez" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="mailto:lipegus77@gmail.com" data-i18n="hero.email">E-mail</a>
+    <div class="hero-texto">
+      <p class="selo"><span class="ponto" aria-hidden="true"></span><span data-i18n="hero.badge">Em busca da primeira oportunidade</span></p>
+      <p class="ola" data-i18n="hero.hello">Olá, eu sou</p>
+      <h1>Luiz Felipe</h1>
+      <p class="subtitulo" data-i18n="hero.subtitle">Desenvolvedor em formação | Full Stack</p>
+      <p class="resumo" data-i18n="hero.summary">Estudante de Engenharia de Software com foco em Java e Spring Boot, em busca da primeira oportunidade na área de tecnologia.</p>
+      <div class="acoes">
+        <a class="btn primario" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
+        <a class="btn" href="https://github.com/Liipez" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:lipegus77@gmail.com" data-i18n="hero.email">E-mail</a>
+      </div>
+      <ul class="chips destaque" aria-label="Tecnologias">
+        <li>Java</li><li>Spring Boot</li><li>MySQL</li><li>MongoDB</li><li>JavaScript</li><li>Python</li>
+      </ul>
+    </div>
+    <div class="avatar" aria-hidden="true">
+      <span class="iniciais">LF</span>
+      <img class="foto" id="foto" alt="" hidden>
     </div>
   </header>
 
   <main id="conteudo">
     <section id="sobre" class="about" aria-labelledby="t-sobre">
       <h2 id="t-sobre" data-i18n="about.title">Sobre mim</h2>
-      <p data-i18n="about.p1">💻 Estudante de Engenharia de Software e desenvolvedor em formação, em busca da primeira oportunidade na área de tecnologia. Atualmente estudo Java com Programação Orientada a Objetos (POO) e o ecossistema Spring, com foco em Spring Boot para desenvolvimento de aplicações backend robustas.</p>
-      <p data-i18n="about.p2">🚀 Tenho experiência prática no desenvolvimento backend com Java e Spring Boot, utilizando bancos de dados como MySQL e H2 para testes. Também possuo conhecimentos em Python, C#, HTML, CSS e JavaScript, ampliando minha visão como desenvolvedor full stack em evolução.</p>
-      <p data-i18n="about.p3">🔎 Estou constantemente aprimorando meus conhecimentos em lógica de programação, algoritmos, Git, GitHub e boas práticas de desenvolvimento.</p>
-      <p data-i18n="about.p4">🎯 Meu objetivo é conquistar minha primeira oportunidade como desenvolvedor e evoluir continuamente na área de software.</p>
+      <div class="sobre-grid">
+        <div class="texto">
+          <p data-i18n="about.p1">💻 Estudante de Engenharia de Software e desenvolvedor em formação, em busca da primeira oportunidade na área de tecnologia. Atualmente estudo Java com Programação Orientada a Objetos (POO) e o ecossistema Spring, com foco em Spring Boot para desenvolvimento de aplicações backend robustas.</p>
+          <p data-i18n="about.p2">🚀 Tenho experiência prática no desenvolvimento backend com Java e Spring Boot, utilizando bancos de dados como MySQL e H2 para testes. Também possuo conhecimentos em Python, C#, HTML, CSS e JavaScript, ampliando minha visão como desenvolvedor full stack em evolução.</p>
+          <p data-i18n="about.p3">🔎 Estou constantemente aprimorando meus conhecimentos em lógica de programação, algoritmos, Git, GitHub e boas práticas de desenvolvimento.</p>
+          <p data-i18n="about.p4">🎯 Meu objetivo é conquistar minha primeira oportunidade como desenvolvedor e evoluir continuamente na área de software.</p>
+        </div>
+        <aside class="fatos" aria-label="Resumo">
+          <dl>
+            <div><dt data-i18n="facts.focus">Foco</dt><dd data-i18n="facts.focus.v">Java e Spring Boot</dd></div>
+            <div><dt data-i18n="facts.study">Estudando</dt><dd data-i18n="facts.study.v">Engenharia de Software</dd></div>
+            <div><dt data-i18n="facts.langs">Idiomas</dt><dd data-i18n="facts.langs.v">Português, Inglês e Espanhol</dd></div>
+            <div><dt data-i18n="facts.where">Local</dt><dd data-i18n="facts.where.v">Brasil</dd></div>
+          </dl>
+        </aside>
+      </div>
     </section>
 
     <section id="habilidades" class="skills" aria-labelledby="t-hab">
@@ -72,51 +94,33 @@
       <div class="cards">
 
         <article class="card">
-          <div class="capa" aria-hidden="true">💊</div>
-          <h3>Controle de Medicamentos</h3>
-          <ul class="chips pequeno"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Angular</li></ul>
-          <p data-i18n="p.med">API em Spring Boot e app web instalável (Angular) para cuidadores e idosos controlarem medicamentos, doses e estoque, com avisos por e-mail e no celular, autenticação JWT e testes de integração.</p>
-          <a href="https://github.com/Liipez/controle-medicamentos" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
+          <div class="capa c1" aria-hidden="true"><span>💊</span></div>
+          <div class="corpo">
+            <h3>Controle de Medicamentos</h3>
+            <ul class="chips pequeno"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Angular</li></ul>
+            <p data-i18n="p.med">API em Spring Boot e app web instalável (Angular) para cuidadores e idosos controlarem medicamentos, doses e estoque, com avisos por e-mail e no celular, autenticação JWT e testes de integração.</p>
+            <a href="https://github.com/Liipez/controle-medicamentos" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
+          </div>
         </article>
 
         <article class="card">
-          <div class="capa" aria-hidden="true">💬</div>
-          <h3>HyvexIA Desktop</h3>
-          <ul class="chips pequeno"><li>Java 21</li><li>JavaFX</li><li>MongoDB</li><li>API Groq</li></ul>
-          <p data-i18n="p.chat">Aplicativo desktop de chat com inteligência artificial, com login, conversas salvas e uma base de conhecimento que a IA consulta para responder com mais contexto.</p>
-          <a href="https://github.com/Liipez/ChatIA-Desktopp" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
+          <div class="capa c2" aria-hidden="true"><span>💬</span></div>
+          <div class="corpo">
+            <h3>HyvexIA Desktop</h3>
+            <ul class="chips pequeno"><li>Java 21</li><li>JavaFX</li><li>MongoDB</li><li>API Groq</li></ul>
+            <p data-i18n="p.chat">Aplicativo desktop de chat com inteligência artificial, com login, conversas salvas e uma base de conhecimento que a IA consulta para responder com mais contexto.</p>
+            <a href="https://github.com/Liipez/ChatIA-Desktopp" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
+          </div>
         </article>
 
         <article class="card">
-          <img src="assets/caffe-lovers.png" width="1100" height="720" loading="lazy" alt="Painel de produtos do sistema Coffee Lovers" data-i18n-alt="p.cafe.alt">
-          <h3>Coffee Lovers</h3>
-          <ul class="chips pequeno"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p data-i18n="p.cafe">Sistema para cafeterias, somente front-end, com CRUD completo de produtos: busca, filtros, validações e dados salvos no navegador.</p>
-          <a href="https://github.com/Liipez/Caffe-lovers" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
-        </article>
-
-        <article class="card">
-          <div class="capa" aria-hidden="true">🏛️</div>
-          <h3>Brasília Participa</h3>
-          <ul class="chips pequeno"><li>JavaScript</li></ul>
-          <p data-i18n="p.bsb">Projeto acadêmico em equipe: portal de participação cidadã.</p>
-          <a href="https://github.com/Liipez/Brasilia-Participa" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
-        </article>
-
-        <article class="card">
-          <img src="assets/padaria.png" width="1037" height="873" loading="lazy" alt="Estrutura em camadas do sistema de padaria e configuração do banco H2" data-i18n-alt="p.bakery.alt">
-          <h3><span data-i18n="p.bakery.title">Sistema de Padaria</span> <small data-i18n="p.bakery.status">(Em desenvolvimento)</small></h3>
-          <ul class="chips pequeno"><li>Java</li><li>Spring Boot</li><li>JPA</li><li>H2</li></ul>
-          <p data-i18n="p.bakery">API REST em Java com Spring Boot para gestão de uma padaria: cadastro, listagem, edição e exclusão de produtos, além de usuários e compras. Organizada em camadas (controller, serviço e repositório).</p>
-          <a href="https://github.com/Liipez/Padaria" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
-        </article>
-
-        <article class="card">
-          <div class="capa" aria-hidden="true">🤖</div>
-          <h3>QuintaFeira-IA</h3>
-          <ul class="chips pequeno"><li>Python</li><li>JSON</li></ul>
-          <p data-i18n="p.qf">Assistente virtual de terminal em Python: responde a mais de 450 perguntas, aprende respostas novas e executa comandos por voz para abrir sites.</p>
-          <a href="https://github.com/Liipez/QuintaFeira-IA" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
+          <div class="capa c3" aria-hidden="true"><span>🏛️</span></div>
+          <div class="corpo">
+            <h3>Brasília Participa</h3>
+            <ul class="chips pequeno"><li>JavaScript</li></ul>
+            <p data-i18n="p.bsb">Projeto acadêmico em equipe: portal de participação cidadã.</p>
+            <a href="https://github.com/Liipez/Brasilia-Participa" target="_blank" rel="noopener" data-i18n="p.code">🔗 Ver código no GitHub</a>
+          </div>
         </article>
 
       </div>
@@ -124,38 +128,48 @@
     </section>
 
     <section id="formacao" class="education" aria-labelledby="t-edu">
-      <h2 id="t-edu" data-i18n="edu.title">🎓 Formação Acadêmica</h2>
-      <div class="item">
-        <h3 data-i18n="edu.1.title">Técnico em Desenvolvimento de Sistemas</h3>
-        <p data-i18n="edu.1.place">Senac – Centro de Educação Profissional Joaquim Loiola</p>
-        <span data-i18n="edu.status">📚 Cursando</span>
-      </div>
-      <div class="item">
-        <h3 data-i18n="edu.2.title">Engenharia de Software</h3>
-        <p data-i18n="edu.2.place">Uniceplac – Centro Universitário do Planalto Central Apparecido dos Santos</p>
-        <span data-i18n="edu.status">📚 Cursando</span>
-      </div>
-    </section>
-
-    <section id="idiomas" class="languages" aria-labelledby="t-idi">
-      <h2 id="t-idi" data-i18n="lang.title">🌍 Idiomas</h2>
-      <div class="item idioma">
-        <span class="bandeira" aria-hidden="true">🇧🇷</span>
-        <div><strong data-i18n="lang.pt">Português</strong><p data-i18n="lang.pt.level">Nativo</p></div>
-      </div>
-      <div class="item idioma">
-        <span class="bandeira" aria-hidden="true">🇺🇸</span>
-        <div><strong data-i18n="lang.en">Inglês</strong><p data-i18n="lang.en.level">Básico / Intermediário</p></div>
+      <h2 id="t-edu" data-i18n="edu.title">Formação e idiomas</h2>
+      <div class="duas">
+        <div>
+          <h3 class="sub" data-i18n="edu.sub">🎓 Formação Acadêmica</h3>
+          <div class="item">
+            <h4 data-i18n="edu.1.title">Técnico em Desenvolvimento de Sistemas</h4>
+            <p data-i18n="edu.1.place">Senac – Centro de Educação Profissional Joaquim Loiola</p>
+            <span class="status ok" data-i18n="edu.done">✅ Concluído</span>
+          </div>
+          <div class="item">
+            <h4 data-i18n="edu.2.title">Engenharia de Software</h4>
+            <p data-i18n="edu.2.place">Uniceplac – Centro Universitário do Planalto Central Apparecido dos Santos</p>
+            <span class="status" data-i18n="edu.status">📚 Cursando</span>
+          </div>
+        </div>
+        <div>
+          <h3 class="sub" data-i18n="lang.title">🌍 Idiomas</h3>
+          <div class="item idioma">
+            <span class="selo-idioma" aria-hidden="true">PT</span>
+            <div><strong data-i18n="lang.pt">Português</strong><p data-i18n="lang.pt.level">Nativo</p></div>
+          </div>
+          <div class="item idioma">
+            <span class="selo-idioma" aria-hidden="true">EN</span>
+            <div><strong data-i18n="lang.en">Inglês</strong><p data-i18n="lang.en.level">Básico / Intermediário</p></div>
+          </div>
+          <div class="item idioma">
+            <span class="selo-idioma" aria-hidden="true">ES</span>
+            <div><strong data-i18n="lang.es">Espanhol</strong><p data-i18n="lang.es.level">Básico</p></div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="contato" class="contact" aria-labelledby="t-cont">
-      <h2 id="t-cont" data-i18n="contact.title">Contato</h2>
-      <p data-i18n="contact.text">Em busca da minha primeira oportunidade como desenvolvedor. Vamos conversar?</p>
-      <div class="links">
-        <a class="btn" href="mailto:lipegus77@gmail.com">✉️ lipegus77@gmail.com</a>
-        <a class="btn" href="https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b" target="_blank" rel="noopener"><img src="linkedin.png" width="22" height="22" alt="">LinkedIn</a>
-        <a class="btn" href="https://github.com/Liipez" target="_blank" rel="noopener"><img src="github.png" width="22" height="22" alt="">GitHub</a>
+      <div class="contato-caixa">
+        <h2 id="t-cont" data-i18n="contact.title">Contato</h2>
+        <p data-i18n="contact.text">Em busca da minha primeira oportunidade como desenvolvedor. Vamos conversar?</p>
+        <div class="links">
+          <a class="btn primario" href="mailto:lipegus77@gmail.com">✉️ lipegus77@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b" target="_blank" rel="noopener"><img src="linkedin.png" width="22" height="22" alt="">LinkedIn</a>
+          <a class="btn" href="https://github.com/Liipez" target="_blank" rel="noopener"><img src="github.png" width="22" height="22" alt="">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
@@ -164,6 +178,6 @@
     <p>© 2026 Luiz Felipe</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
